@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M1 1 L8 5 L1 9" fill="none" stroke="#9A9A9A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <clipPath id="card"><rect x="4" y="4" width="1192" height="292" rx="28"/></clipPath>
+    <style>
+      .t{font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif}
+    </style>
+  </defs>
+
+  <!-- 纸面卡片 -->
+  <rect x="4" y="4" width="1192" height="292" rx="28" fill="#FFFBF4" stroke="#EDE4D6" stroke-width="2"/>
+
+  <!-- 马卡龙色块 -->
+  <g clip-path="url(#card)">
+  <circle cx="70" cy="40" r="70" fill="#FFE3D8" opacity=".8"/>
+  <circle cx="1150" cy="270" r="80" fill="#D7F0E4" opacity=".8"/>
+  </g>
+  <circle cx="760" cy="40" r="18" fill="#E4DDF7"/>
+  <circle cx="805" cy="262" r="10" fill="#FFF0B8"/>
+  <circle cx="40" cy="250" r="8" fill="#D7F0E4"/>
+
+  <!-- 主标语 -->
+  <text x="80" y="140" class="t" font-size="32" font-weight="600" fill="#2F2F2F">让几个 AI 像一个小团队那样分工、验收、返工</text>
+
+  <!-- 标签 -->
+  <g class="t" font-size="18" fill="#3D3D3D">
+    <rect x="80" y="174" width="138" height="38" rx="19" fill="#D7F0E4"/>
+    <text x="149" y="199" text-anchor="middle">多 Agent 协作</text>
+    <rect x="232" y="174" width="112" height="38" rx="19" fill="#FFE3D8"/>
+    <text x="288" y="199" text-anchor="middle">桌面工具</text>
+    <rect x="358" y="174" width="96" height="38" rx="19" fill="#E4DDF7"/>
+    <text x="406" y="199" text-anchor="middle">Python</text>
+  </g>
+
+  <!-- 四工位闭环小涂鸦 -->
+  <g class="t" font-size="22" font-weight="600" fill="#3D3D3D" text-anchor="middle">
+    <path d="M948 92 L1022 92" fill="none" stroke="#9A9A9A" stroke-width="2" stroke-dasharray="1 0" marker-end="url(#ah)"/>
+    <path d="M1060 128 L1060 172" fill="none" stroke="#9A9A9A" stroke-width="2" marker-end="url(#ah)"/>
+    <path d="M1022 208 L948 208" fill="none" stroke="#9A9A9A" stroke-width="2" marker-end="url(#ah)"/>
+    <path d="M910 172 L910 128" fill="none" stroke="#9A9A9A" stroke-width="2" stroke-dasharray="5 6" marker-end="url(#ah)"/>
+
+    <circle cx="910" cy="92" r="34" fill="#FFF0B8" stroke="#2F2F2F" stroke-width="2"/>
+    <text x="910" y="100">规</text>
+    <circle cx="1060" cy="92" r="34" fill="#D7F0E4" stroke="#2F2F2F" stroke-width="2"/>
+    <text x="1060" y="100">监</text>
+    <circle cx="1060" cy="208" r="34" fill="#FFE3D8" stroke="#2F2F2F" stroke-width="2"/>
+    <text x="1060" y="216">执</text>
+    <circle cx="910" cy="208" r="34" fill="#E4DDF7" stroke="#2F2F2F" stroke-width="2"/>
+    <text x="910" y="216">审</text>
+  </g>
+</svg>
